@@ -23,19 +23,19 @@
       {
         "label": "Alva Personal Care · Trabajo actual",
         "title": "Compre Alva — Portal B2B & E-commerce",
-        "desc": "Plataforma digital completa para los comercios de Alva Personal Care, unificando e-commerce B2B, autoservicio, gestión de tickets e integración con ERP en un único ecosistema. Trabajé principalmente en el backend (Django/DRF) y fui responsable del módulo de e-commerce de punta a punta — modelado, reglas de negocio, APIs e integraciones.",
+        "desc": "Plataforma digital completa para los comercios de Alva Personal Care, unificando e-commerce B2B, autoservicio, gestión de tickets e integración con ERP en un único ecosistema. Trabajé principalmente en el backend (Django/DRF) y fui responsable del módulo de e-commerce de punta a punta — modelado, reglas de negocio, APIs e integraciones. Más recientemente, creé a Nanda, la asistente de IA que arma pedidos por conversación.",
         "stats": [
           {
-            "num": "2.700+",
+            "num": "3.100+",
             "label": "commits en el monorepo (equipo de 5 devs)"
           },
           {
-            "num": "850+",
+            "num": "1.000+",
             "label": "commits de mi autoría"
           },
           {
-            "num": "7",
-            "label": "integraciones externas: Omie, Datafrete, SendGrid, Huggy, Nextags (WhatsApp), CNPJá y Cadê Meu Pedido"
+            "num": "9",
+            "label": "integraciones externas: Omie, Asaas, Datafrete, SendGrid, Huggy, Nextags (WhatsApp), CNPJá, Cadê Meu Pedido y OpenAI"
           },
           {
             "num": "E2E",
@@ -43,20 +43,26 @@
           }
         ],
         "highlights": [
+          "Nanda, asistente de IA de pedidos: el operador conversa por texto, audio, captura o PDF y ella arma el pedido con function calling sobre catálogo, stock e historial del cliente, confirmando siempre antes de registrar",
+          "Evaluación automatizada de Nanda: 45 casos reales simulados sin llamar al modelo, para medir regresiones en cada cambio de prompt o herramienta",
+          "IA en el día a día del operador: pedido sugerido al digitar, resumen del ticket y apertura de tickets a partir de una captura, un PDF o una conversación",
           "Arquitectura genérica de carrito/checkout (GenericForeignKey): el mismo motor atiende lives, campañas, promociones y tienda sin duplicación",
           "Catálogo completo con tablas de precio por cliente, SKUs habilitados, medios y especificaciones",
-          "CMS de vitrina con bloques dinámicos configurables desde el admin — banners programados, sliders, reels, categorías, cinta deslizante y “lo más comprado por ti”",
+          "CMS de vitrina con bloques dinámicos configurables desde el admin — banners programados en imagen o vídeo, mosaico de banners, foto con productos marcados (shop the look), producto y colección en scroll con mini PDP, reels y “lo más comprado por ti”",
           "Motor promocional: cupones, regalos por valor y cantidad, envío gratis condicional y descuento manual por ítem",
           "Integración bidireccional con el ERP Omie: facturas electrónicas, boletos, webhooks idempotentes y aprobación de pedidos por lote con cola serial",
           "Costos y kits: costo sincronizado desde Omie por webhook, composición de kits con recálculo por lote y bloqueo automático de productos sin costo",
           "Help desk con flujos configurables, campos dinámicos, @menciones, automatización de e-mails por etapa y SLA en días hábiles",
-          "Encuestas de NPS y CSAT: invitación por WhatsApp tras la entrega o la atención, cadencia de recordatorios configurable, formulario público e informes con exportación CSV",
-          "Alta de clientes con reconocimiento de cadenas vía CNPJá, decisión auditada en la aprobación y reglas específicas para clientes SUFRAMA"
+          "Encuestas de NPS y CSAT: invitación por WhatsApp tras la entrega o la atención, cadencia de recordatorios configurable, formulario público, nota por agente integrada con Huggy e informes con exportación CSV",
+          "Alta de clientes con reconocimiento de cadenas vía CNPJá, decisión auditada en la aprobación y reglas específicas para clientes SUFRAMA",
+          "Kanban de tickets paginado, filtrado y ordenado en el backend, con scroll infinito por columna y migración por lotes entre kanbans",
+          "Herramientas del operador: rentabilidad y % de costo en el pedido, historial de pedidos del cliente en Omie, campañas acumulables o exclusivas e informe de ventas por campaña"
         ],
         "tags": [
           "Django",
           "DRF",
           "Celery",
+          "OpenAI",
           "PostgreSQL",
           "Next.js 15",
           "TypeScript",
@@ -70,11 +76,11 @@
         "desc": "Aplicación interna en Django integrada con el ERP Omie, con herramientas para mayoreo, conciliación de retail (Shopify × Bling), logística y facturación, y un nuevo frontend en Next.js que reemplaza las pantallas heredadas. Trabajé principalmente en CadU — el CRM de leads de los representantes comerciales — del modelo de datos a la interfaz, además de los módulos de logística y conciliación.",
         "stats": [
           {
-            "num": "900+",
+            "num": "1.000+",
             "label": "commits en el repositorio"
           },
           {
-            "num": "180+",
+            "num": "190",
             "label": "commits de mi autoría"
           },
           {
@@ -107,7 +113,7 @@
         "desc": "Tema personalizado sobre Dawn para una marca brasileña de cosméticos naturales: desde la home hasta las páginas de campañas estacionales, programa de cashback y área de carreras. Tipografía propietaria (SeivaDisplay), sistema de metafields para tags, videos y productos relacionados, y componentes reutilizables distribuidos por toda la tienda.",
         "stats": [
           {
-            "num": "90+",
+            "num": "100+",
             "label": "secciones y snippets Liquid creados desde cero"
           },
           {
@@ -115,11 +121,11 @@
             "label": "páginas institucionales con template propio"
           },
           {
-            "num": "7",
+            "num": "8",
             "label": "layouts de colección"
           },
           {
-            "num": "4",
+            "num": "8",
             "label": "layouts de página de producto"
           },
           {
@@ -128,6 +134,9 @@
           }
         ],
         "highlights": [
+          "Línea de perfumes: colección y páginas de producto por familia olfativa, con secciones propias de notas, fórmula, perfiles y elección guiada",
+          "Páginas de kit con hotspots sobre la foto, vídeos y testimonios, y colección de kits de Navidad",
+          "SEO técnico: auditoría de título y description de 420 páginas con borradores listos, JSON-LD de producto en snippet propio y robots.txt personalizado",
           "Mega menú custom con lógica de hover/click y submenús independientes",
           "Carruseles y banners con programación por fecha de inicio y fin",
           "Card de producto con badge de descuento automático, swatches vía metafield y cambio de imagen al hacer hover",
@@ -258,6 +267,15 @@
         ]
       },
       {
+        "title": "Inscritos × Ventas — TikTok Shop",
+        "desc": "Panel estático que cruza la planilla de creadores inscritos con las ventas de TikTok Shop: embudo de inscritos, top 15 por GMV, comparativo por período y detección de @ mal escritos.",
+        "tags": [
+          "JavaScript",
+          "HTML",
+          "Análisis de datos"
+        ]
+      },
+      {
         "title": "PegaBox",
         "desc": "Concepto de startup creado en un evento de startups: lockers residenciales inteligentes por suscripción, atacando el last-mile delivery en Brasil. Investigación de campo con 90+ encuestados y tres planes de suscripción.",
         "tags": [
@@ -289,9 +307,10 @@
           "Django REST Framework",
           "Next.js",
           "Shopify",
-          "Cloudflare"
+          "Cloudflare",
+          "OpenAI"
         ],
-        "desc": "Portal B2B Compre Alva, Alva Tools y las tiendas Shopify de Alva y Good Mood — de la base de datos a la interfaz."
+        "desc": "Portal B2B Compre Alva, Alva Tools y las tiendas Shopify de Alva y Good Mood — de la base de datos a la interfaz — y Nanda, la asistente de IA que arma pedidos por conversación."
       },
       {
         "period": "dic 2024 — ene 2025",
@@ -348,7 +367,7 @@
   },
   "about": {
     "sectionTitle": "Sobre mí",
-    "p1": "Soy desarrollador de Joinville-SC (Brasil), nacido en noviembre de 1996, enfocado en e-commerce y productos digitales. Actualmente trabajo como dev full-stack en Alva Personal Care, de la base de datos al píxel: arquitectura de backend en Django, interfaces en Next.js y personalizaciones profundas en Shopify.",
+    "p1": "Soy desarrollador de Joinville-SC (Brasil), nacido en noviembre de 1996, enfocado en e-commerce y productos digitales. Actualmente trabajo como dev full-stack en Alva Personal Care, de la base de datos al píxel: arquitectura de backend en Django, interfaces en Next.js y personalizaciones profundas en Shopify. En 2026 empecé también a construir productos con IA, como Nanda, la asistente de pedidos del portal B2B.",
     "p2": "También tengo experiencia con WordPress y tiendas Tray, además de integraciones con Bling, Omie y REST APIs en general. En proyectos personales exploro Rust para apps de escritorio y Next.js con Supabase.",
     "educationTitle": "Formación",
     "education": [
@@ -373,6 +392,10 @@
       {
         "area": "Frontend",
         "stack": "Next.js · React · TypeScript"
+      },
+      {
+        "area": "IA",
+        "stack": "OpenAI API · function calling · transcripción de audio · evaluaciones"
       },
       {
         "area": "Web",
